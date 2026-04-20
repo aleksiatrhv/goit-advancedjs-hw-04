@@ -14,7 +14,7 @@ let query = '';
 let page = 1;
 const perPage = 15;
 
-const form = document.querySelector('.search-form');
+const form = document.querySelector('.form');
 const loadMoreBtn = document.querySelector('.load-more');
 
 form.addEventListener('submit', async (event) => {
